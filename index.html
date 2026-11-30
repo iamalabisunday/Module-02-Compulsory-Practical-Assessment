@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Demonstrate live HTML fluency by creating, structuring, linking, forming, repairing, and explaining markup without copied boilerplate."
+    />
+
+    <title>Module 02 Compulsory Practical Assessment</title>
+  </head>
+
+  <body>
+    <header>
+      <h1>My Website</h1>
+
+      <!-- Challenge 2: Semantic Navigation -->
+      <nav aria-label="Main navigation">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section id="home">
+        <h2>Welcome</h2>
+
+        <p>
+          Welcome to my website. This project demonstrates my understanding of
+          HTML foundations.
+        </p>
+      </section>
+
+      <section id="about">
+        <h2>About Me</h2>
+
+        <!-- Challenge 5: Repaired Image -->
+        <img
+          src="./Image/Peter.jpg"
+          alt="Sunday Peter Profile image"
+          width="300"
+          height="300"
+        />
+
+        <!-- Challenge 3: Proper Content Structure -->
+        <article>
+          <h3>Frontend Development</h3>
+
+          <p>
+            Frontend development involves building the part of an application
+            users interact with.
+          </p>
+
+          <h4>Things frontend developers learn:</h4>
+
+          <ul>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+          </ul>
+        </article>
+      </section>
+
+      <section>
+        <h2>My Projects</h2>
+
+        <p>
+          This section contains information about my projects and the things I
+          have worked on.
+        </p>
+      </section>
+
+      <section id="contact">
+        <h2>Contact Me</h2>
+
+        <!-- Challenge 4: Accessible Contact Form -->
+        <form action="#" method="post">
+          <fieldset>
+            <legend>Personal Information</legend>
+
+            <p>
+              <label for="name">Name:</label>
+
+              <input
+                type="text"
+                id="name"
+                name="name"
+                autocomplete="name"
+                required
+              />
+            </p>
+
+            <p>
+              <label for="email">Email:</label>
+
+              <input
+                type="email"
+                id="email"
+                name="email"
+                autocomplete="email"
+                required
+              />
+            </p>
+
+            <p>
+              <label for="phone">Phone:</label>
+
+              <input type="tel" id="phone" name="phone" autocomplete="tel" />
+            </p>
+          </fieldset>
+
+          <fieldset>
+            <legend>Message Information</legend>
+
+            <p>
+              <label for="subject">Subject:</label>
+
+              <input type="text" id="subject" name="subject" required />
+            </p>
+
+            <p>
+              <label for="message">Message:</label>
+
+              <textarea
+                id="message"
+                name="message"
+                rows="6"
+                cols="40"
+                required
+              ></textarea>
+            </p>
+          </fieldset>
+
+          <button type="submit">Submit</button>
+        </form>
+      </section>
+    </main>
+
+    <!-- Challenge 5: Native HTML Button -->
+    <footer>
+      <p>2026 Sunday - Module 02 Compulsory Practical Assessment.</p>
+    </footer>
+  </body>
+</html>
